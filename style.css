@@ -55,8 +55,15 @@ nav {
     font-weight: 800;
 }
 
-.logo .emoji {
-    font-size: 28px;
+.logo-img {
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: white;
+    padding: 4px;
+    box-shadow: 0 4px 10px rgba(255, 107, 53, 0.2);
+    border: 1px solid rgba(255, 107, 53, 0.1);
 }
 
 .logo .text {
@@ -374,6 +381,9 @@ footer {
 }
 
 .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     font-weight: 800;
     font-size: 20px;
 }
